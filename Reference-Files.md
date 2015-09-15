@@ -15,6 +15,10 @@ http://broadinstitute.github.io/picard/
 ### BWA
 http://sourceforge.net/projects/bio-bwa/files/
 
+### Maven for building 3+
+
+https://maven.apache.org/install.html
+
 #Datasets 
 
 download from
