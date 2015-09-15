@@ -19,4 +19,4 @@ http://sourceforge.net/projects/bio-bwa/files/
 
 download from
 
-wget http://glom.sph.umich.edu/TargetedSequencingPipelineReferences/ .*
+wget http://glom.sph.umich.edu/TargetedSequencingPipelineReferences/* .
